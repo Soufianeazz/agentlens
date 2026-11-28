@@ -1793,3 +1793,11 @@ pungme,Pung Worathiti Manosroi,,pungme,,,"I build stuff.
 ",pung.me,44,superagent-desktop,https://github.com/pungme/superagent-desktop,"Free, open-source Mac app for Claude Code, Codex and Antigravity. Your AI coding agent with a real browser, iOS Simulator, parallel chats on git workt",39,TypeScript,new,,
 opena2a-org,opena2a.org,info@opena2a.org,opena2a,,,Open-source security for AI agents,https://opena2a.org,34,hackmyagent,https://github.com/opena2a-org/hackmyagent,"Metasploit for AI agents: scan, attack, and fix AI agents and MCP servers. Open source security toolkit.",94,TypeScript,new,,
 REAL-Lab-NU,REAL-Lab-NU,,,,,,,7,MedicalRSI,https://github.com/REAL-Lab-NU/MedicalRSI,MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution,4,Python,new,,
+tranhoangtu-it,Trần Hoàng Tú,tranhoangtu.it@gmail.com,,Open Source,Vietnam 🇻🇳,"Full-Stack Developer
+.NET · TypeScript · Python · Rust 
+Building the openS ecosystem 🔧",https://tuth.site,12,agentlens,https://github.com/tranhoangtu-it/agentlens,"Self-hosted observability for AI agents — trace tool calls, visualize decision trees, and debug agent runs.",4,Python,new,,
+LofiSu,LofiSu,,su_lofi,,China,"Learning is a Lifelong Journey.
+
+
+",,1633,LofiBot,https://github.com/LofiSu/LofiBot,"A local-first TypeScript AI agent that turns messages and scheduled events into tasks, with a Router and background Workers.",161,TypeScript,new,,
+wzc520pyfm,wzc520pyfm,1528857653@qq.com,,OceanBase,hangzhou,I have a computer,,164,open-intelligent-ui,https://github.com/wzc520pyfm/open-intelligent-ui,Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.,59,TypeScript,new,,
