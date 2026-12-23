@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "last_day": 1,
-    "last_week": 36,
-    "last_month": 109
-  },
-  {
     "date": "2026-11-20",
     "last_day": 0,
     "last_week": 24,
@@ -178,5 +172,11 @@
     "last_day": 16,
     "last_week": 40,
     "last_month": 187
+  },
+  {
+    "date": "2026-12-23",
+    "last_day": 4,
+    "last_week": 32,
+    "last_month": 191
   }
 ]
